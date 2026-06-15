@@ -11,9 +11,7 @@ RUN pip install --no-cache-dir -r requirements.txt
 
 COPY main.py .
 
-# Download model từ Hugging Face lúc build
-ARG MODEL_URL
-RUN wget -O best.pt "$MODEL_URL"
+RUN wget -O best.pt "https://huggingface.co/Loc254/plate-recognition/resolve/main/best.pt"
 
 EXPOSE 8000
 
